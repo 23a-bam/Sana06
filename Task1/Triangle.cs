@@ -18,6 +18,13 @@ public class Triangle : Shape
         this.C = c;
     }
 
+    public Triangle(Triangle triangle)
+    {
+        this.A = triangle.A;
+        this.B = triangle.B;
+        this.C = triangle.C;
+    }
+
     private bool CheckTriangleInequality(double a, double b, double c)
     {
         return a + b > c && a + c > b && b + c > a;
@@ -36,6 +43,6 @@ public class Triangle : Shape
 
     public override void GetInfo()
     {
-        Console.WriteLine($"Трикутник зі сторонами: {A:F4} {B:F4} {C:F4}, периметром {CalculatePerimeter():F4}, площею  {CalculateArea():F4}");
+        Console.WriteLine($"Трикутник зі сторонами: {A:F4} {B:F4} {C:F4}, периметром {CalculatePerimeter():F4}, площею {CalculateArea():F4}");
     }
 }

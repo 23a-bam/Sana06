@@ -32,6 +32,6 @@ public class Rectangle : Shape
 
     public override void GetInfo()
     {
-        Console.WriteLine($"Прямокутник з довжиною {Length:F4}, шириною {Width:F4}, периметром {CalculatePerimeter():F4}, площею  {CalculateArea():F4}");
+        Console.WriteLine($"Прямокутник з довжиною {Length:F4}, шириною {Width:F4}, периметром {CalculatePerimeter():F4}, площею {CalculateArea():F4}");
     }
 }

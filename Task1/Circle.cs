@@ -27,6 +27,6 @@ public class Circle : Shape
 
     public override void GetInfo()
     {
-        Console.WriteLine($"Коло з радіусом {Radius:F4}, периметром {CalculatePerimeter():F4}, площею  {CalculateArea():F4}");
+        Console.WriteLine($"Коло з радіусом {Radius:F4}, периметром {CalculatePerimeter():F4}, площею {CalculateArea():F4}");
     }
 }
